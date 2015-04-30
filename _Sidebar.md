@@ -1,3 +1,3 @@
 Links
-- [THINkSHELL](www.thinkshell.fr/en)
-- [Navier](www.navier.enpc.fr)
+- [THINkSHELL](http://www.thinkshell.fr/en)
+- [Navier](http://www.navier.enpc.fr)
