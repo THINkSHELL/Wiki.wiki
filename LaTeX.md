@@ -1,3 +1,3 @@
 Ressources about LaTex
 
-[THINkSHELL](www.thinkshell.fr/en)
+[THINkSHELL](https://www.thinkshell.fr/en)
