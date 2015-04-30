@@ -1,3 +1,3 @@
 Links
 - [THINkSHELL](http://www.thinkshell.fr/en)
-- [Navier](http://www.navier.enpc.fr)
+- [Navier](http://navier.enpc.fr/Materiaux-et-Structures?lang=en)
