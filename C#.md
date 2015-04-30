@@ -1,1 +1,1 @@
-Ressources on C# developpement
+Ressources sur le développement C#
