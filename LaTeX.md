@@ -65,6 +65,7 @@ filecolor=green}
 
 ##### equations
 
+[Advanced Mathematics](http://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics)
 - toujours utiliser l'environnement *equation* ou *subequations* et pas *align*
 - dans l'environement *equation*, recourir à : *aligned*, *split*, *gather*
 - \label{} avant ou après l'instruction \end{equation} donne un labelling par numéro d'apprition ou par paragraphe
